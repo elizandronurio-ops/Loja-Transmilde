@@ -1,0 +1,24 @@
+
+User-agent: *
+
+# Páginas privadas - não indexar
+Disallow: /admin
+Disallow: /admin/
+Disallow: /login
+Disallow: /registo
+Disallow: /checkout
+Disallow: /carrinho
+Disallow: /obrigado
+Disallow: /conta
+
+# Páginas públicas - permitir indexação
+Allow: /
+Allow: /loja
+Allow: /produto/
+Allow: /sobre
+Allow: /contactos
+Allow: /faq
+Allow: /termos
+Allow: /privacidade
+
+Sitemap: https://example.com/sitemap.xml
